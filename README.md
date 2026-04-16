@@ -1,6 +1,5 @@
 # IOT-ROBOTIC-ARM
 A college project and providing to open source
-Here’s a clean, professional **GitHub README.md** for your **IoT Robotic Arm Project**. You can copy–paste and customize it 👇
 
 ---
 
